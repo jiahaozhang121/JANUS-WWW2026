@@ -8,7 +8,6 @@ The main libraries and their specific versions used in our experiments are as fo
 
 -   `torch==1.11.0`
 -   `dgl==0.9.0`
--   `pyro-ppl==1.8.1`
 
 ## Directory Structure
 
@@ -20,7 +19,6 @@ JANUS/
 |   attack_main.py      # The main script for running attacks
 |   attack_utils.py
 |   model.py
-|   evaluation_utils.py
 |   gnn_models.py
 |
 |----datasets/
@@ -45,7 +43,7 @@ For our experiments, the number of discrete latent codes (`--num_discrete_codes`
 Bash
 
 ```
-python attack_main.py --dataset cora --victim_model gcn --node_budget 1 --edge_budget 1 --num_discrete_codes 7 --ot_loss_weight 0.01 --enable-evaluation
+python attack_main.py --dataset cora --victim_model gcn --node_budget 1 --edge_budget 1 --num_discrete_codes 7 --ot_loss_weight 0.01 
 ```
 
 ------
